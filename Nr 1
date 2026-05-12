@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>VORNAME NACHNAME – Homepage</title>
+</head>
+<body>
+
+  <!-- 2.1 Überschrift -->
+  <h1>VORNAME NACHNAME KLASSE</h1>
+
+  <!-- 2.2 Unterüberschrift Adresse -->
+  <h2>Adresse</h2>
+
+  <!-- 2.3 Absatz mit Adresse -->
+  <p>
+    STRASSE UND HAUSNUMMER<br>
+    PLZ ORT
+  </p>
+
+  <!-- 2.4 Unterüberschrift Schulbildung -->
+  <h2>Schulbildung</h2>
+  <ol>
+    <li>EINTRITTSJAHR – VOLKSSCHULE</li>
+    <li>EINTRITTSJAHR – UNTERSTUFE</li>
+    <li>EINTRITTSJAHR – OBERSTUFE</li>
+  </ol>
+
+  <!-- 2.5 Unterüberschrift Inhalt -->
+  <h2>Inhalt</h2>
+  <ul>
+    <li><a href="medienseite.html">Medienseite</a></li>
+    <li><a href="linz.html">Linz-Seite</a></li>
+    <li><a href="dynamisch.html">Dynamische-Datenseite</a></li>
+  </ul>
+
+</body>
+</html>
